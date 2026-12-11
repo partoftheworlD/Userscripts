@@ -5,6 +5,7 @@
 // @version     1.0.0
 //
 // @match       https://amd.online/*.html
+// @match       https://www.amedia.biz/*.html
 // @grant       none
 //
 // @author      partoftheworlD
